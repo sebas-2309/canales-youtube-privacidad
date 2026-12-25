@@ -1,0 +1,117 @@
+{
+ "at": "2026-12-25T18:15:31Z",
+ "fecha": "2026-12-25",
+ "canales": [
+  {
+   "id": "maestro-ia",
+   "nombre": "Maestro IA",
+   "url": "https://www.youtube.com/@maestro_iax",
+   "dias": [
+    "mié",
+    "vie",
+    "dom"
+   ],
+   "hora": "18:00",
+   "toca": true,
+   "subs": null,
+   "subs7": null,
+   "vistas": null,
+   "hoy": {
+    "estado": "produciendo",
+    "etapa": "produciendo",
+    "sale": null
+   },
+   "proximo": "dom",
+   "ultimo": {
+    "titulo": "¿Vale 20 $ al mes? GPT-6.3 Astra contra Gemini 4 Neon en 4 tareas de oficina",
+    "fecha": "2026-12-25",
+    "vistas": 1,
+    "url": "https://www.youtube.com/watch?v=iZ6gcxKT8uU"
+   },
+   "recientes": [
+    182,
+    112,
+    144,
+    102,
+    39,
+    81,
+    1
+   ],
+   "hist": {}
+  },
+  {
+   "id": "inspiracion-creativa",
+   "nombre": "Inspiración Creativa",
+   "url": "https://www.youtube.com/@inspiracion_creativa",
+   "dias": [
+    "mar",
+    "jue",
+    "sáb"
+   ],
+   "hora": "17:00",
+   "toca": false,
+   "subs": null,
+   "subs7": null,
+   "vistas": null,
+   "hoy": {
+    "estado": "publicado",
+    "etapa": null,
+    "sale": null
+   },
+   "proximo": "sáb",
+   "ultimo": {
+    "titulo": "Qué le pasa a tu cuerpo si dejas el pan 14 días (el día 4 la báscula te engaña)",
+    "fecha": "2026-12-25",
+    "vistas": 2,
+    "url": "https://www.youtube.com/watch?v=gKCPya2jVFM"
+   },
+   "recientes": [
+    32,
+    41,
+    14,
+    58,
+    20,
+    37,
+    2
+   ],
+   "hist": {}
+  },
+  {
+   "id": "mente-practica",
+   "nombre": "Mente Práctica",
+   "url": "https://www.youtube.com/@mentepractica",
+   "dias": [
+    "lun",
+    "mié",
+    "vie"
+   ],
+   "hora": "17:00",
+   "toca": true,
+   "subs": null,
+   "subs7": null,
+   "vistas": null,
+   "hoy": {
+    "estado": "programado",
+    "etapa": null,
+    "sale": "17:00"
+   },
+   "proximo": "lun",
+   "ultimo": {
+    "titulo": "Cómo organizar tus finanzas para 2027 en 7 pasos",
+    "fecha": "2026-12-23",
+    "vistas": 10,
+    "url": "https://www.youtube.com/watch?v=U1QP11xr3XY"
+   },
+   "recientes": [
+    2,
+    11,
+    4,
+    1,
+    25,
+    3,
+    10
+   ],
+   "hist": {}
+  }
+ ]
+}
